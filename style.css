@@ -117,3 +117,7 @@ h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
   color: #fff;
 }
 .btn-brand:hover { filter: brightness(0.9); }
+
+#project .col-lg-4 {
+  margin-bottom: 24px;
+}

@@ -121,3 +121,20 @@ h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
 #project .col-lg-4 {
   margin-bottom: 24px;
 }
+
+/* Versi CV */
+#home { background-image: linear-gradient(90deg, rgba(255,255,255,.92), rgba(255,255,255,.65)), url('Fkj.jpg'); }
+#home { min-height: 75vh; padding: 60px 0; }
+#home .lead { color: var(--rf-dark); }
+.hero-kicker { color: #a85400; font-weight: 700; margin-bottom: 8px; }
+.section-padding { padding-top: 80px; padding-bottom: 80px; }
+.section-title { margin-bottom: 40px; }
+.bg-soft { background-color: #f8f9fa; }
+.box { background: #fff; border: 1px solid #e5e5e5; padding: 24px; }
+.exp { border-left: 4px solid var(--rf-brand); }
+.exp-year { color: #a85400; font-weight: 700; font-size: 14px; }
+.exp-org { color: #666; }
+footer { background: var(--rf-dark); color: #fff; }
+.btn-brand, .btn-brand:hover, .btn-brand:active { color: var(--rf-dark); }
+#contact { background-color: #fff; }
+

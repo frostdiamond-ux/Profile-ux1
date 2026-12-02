@@ -140,7 +140,7 @@ footer { background: var(--rf-dark); color: #fff; }
 
 /* Karya Desain */
 .design { margin: 0; height: 100%; display: flex; flex-direction: column; border: 1px solid #e5e5e5; background: #fff; }
-.design a { display: flex; align-items: center; justify-content: center; aspect-ratio: 4 / 5; background: #f1f1f1; }
+.design .thumb { aspect-ratio: 4 / 5; background: #f1f1f1; }
 .design img { width: 100%; height: 100%; object-fit: contain; }
 .design figcaption { padding: 12px; line-height: 1.4; }
 .design figcaption strong, .design figcaption span { display: block; }
@@ -152,10 +152,11 @@ footer { background: var(--rf-dark); color: #fff; }
 
 /* Sertifikat */
 .cert { margin: 0; height: 100%; background: #fff; border: 1px solid #e5e5e5; }
-.cert a { display: flex; align-items: center; justify-content: center; aspect-ratio: 1.414; background: #f1f1f1; }
+.cert .thumb { aspect-ratio: 1.414; background: #f1f1f1; }
 .cert img { width: 100%; height: 100%; object-fit: contain; }
 .cert figcaption { padding: 16px; }
 .cert h3 { font-size: 16px; margin-bottom: 4px; }
 .cert p { font-size: 14px; color: #666; margin-bottom: 4px; line-height: 1.5; }
 #contact.bg-soft { background-color: #f8f9fa; }
 .navbar-expand-lg .navbar-nav .nav-link { white-space: nowrap; }
+.thumb img { display: block; width: 100%; height: 100%; object-fit: contain; }
